@@ -1,0 +1,16 @@
+#infopic{
+    height: 150px;
+    width: 150px;
+}
+ul{
+    scroll-behavior: smooth;
+    scrollbar-width: 2px;
+    scrollbar-color: red;
+}
+li{
+    margin: 10px auto;
+}
+h4{
+    color: #009fff;
+    font-weight:bold;
+}
